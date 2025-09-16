@@ -35,7 +35,7 @@ class _CachedNetworkImageUrlState extends State<CachedNetworkImageUrl> {
       child:
           widget.url!.isNullOrEmpty()
               ? Image.asset(
-                "assets/images/default_image.jpg",
+                "assets/default_image.jpg",
                 height: widget.height ?? 0,
                 width: widget.width ?? 0,
               )
@@ -63,7 +63,7 @@ class _CachedNetworkImageUrlState extends State<CachedNetworkImageUrl> {
                       color: ColorsManager.moreLighterGray3,
                     ),
                     child: Image.asset(
-                      "assets/images/Image_error.png",
+                      "assets/Image_error.png",
                       color: ColorsManager.gray2,
                     ),
                   );
